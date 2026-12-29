@@ -9,19 +9,17 @@ UPCHAR ROVER AI is a robotics project concept designed to assist in delivering b
 - Simulate medicine delivery.
 - Monitor rover battery status.
 - Provide an emergency alert interface.
-- Explore obstacle detection and camera integration.
 
 ## Current Features
 1. Rover status monitoring.
-2. Area scanning simulation.
-3. Medical delivery simulation.
-4. Emergency alert simulation.
+2. Medical delivery simulation.
+3. Emergency alert simulation.
+4. Obstacle detection
 
 ## Technologies
 - Python
 - Robotics
 - AI integration (planned)
-- Camera integration (planned)
 
 ## Project Status
 Initial Python simulation developed.
@@ -35,8 +33,9 @@ Hardware and AI features are under development.
 
 ## Future Scope
 - Camera-based monitoring.
-- Obstacle detection.
 - Motor-controlled rover.
 - Medical supply delivery prototype.
 - Monitoring dashboard.
--
+- Physical status Indicators
+- Basic Vitals Checks
+- Biometric
