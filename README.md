@@ -28,10 +28,10 @@ Initial Python simulation developed.
 Hardware and AI features are under development.
 
 ## Team Members
-- Shreyash
+- Shreyash Mukkawar
 - Amos Kamble
-- Shreya
-- Nihal
+- Shreya Sawant
+- Nihal Tejwani
 
 ## Future Scope
 - Camera-based monitoring.
